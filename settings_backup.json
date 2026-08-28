@@ -1,0 +1,73 @@
+{
+  "show_edit_predictions": false,
+  "languages": {
+    "Go": {
+      "show_edit_predictions": false,
+    },
+  },
+  "features": {
+    "edit_prediction_provider": "zed",
+  },
+  "git_panel": {
+    "tree_view": true,
+  },
+  "terminal": {
+    "shell": "system",
+  },
+  "autosave": "on_focus_change",
+  "edit_predictions": {
+    "provider": "zed",
+    "mode": "eager",
+    "codestral": {
+      "max_tokens": 150,
+    },
+  },
+  "agent_buffer_font_size": 15.0,
+  "agent": {
+    "always_allow_tool_actions": true,
+    "profiles": {},
+    "default_profile": "write",
+    "default_model": {
+      "provider": "ollama",
+      "model": "qwen3-coder:30b",
+    },
+    "model_parameters": [],
+  },
+
+  "language_models": {
+    "ollama": {
+      "api_url": "http://localhost:11434",
+      "auto_discover": false,
+      "available_models": [
+        {
+          "name": "qwen3-coder:30b",
+          "display_name": "qwen3-coder:30b",
+          "max_tokens": 15000,
+          "supports_tools": true,
+          "supports_thinking": false,
+        },
+      ],
+    },
+  },
+
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "vim_mode": true,
+  "buffer_line_height": "comfortable",
+  "ui_font_family": ".SystemUIFont",
+  "buffer_font_family": ".ZedMono",
+  "ui_font_size": 18.0,
+  "buffer_font_weight": 400.0,
+  "buffer_font_size": 15.0,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "icon_theme": "Material Icon Theme",
+  "theme": "Ayu Dark",
+
+  "project_panel": {
+    "auto_fold_dirs": false,
+  },
+}
